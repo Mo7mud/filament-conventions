@@ -7,6 +7,7 @@ Standing rules from the project owner for every public website a project serves 
 - Every text, picture, list, link and color of a template comes from the panel, with defaults from seeders; nothing on the page exists only in code or only in demo data. Whatever the page shows has its screen in the panel.
 - Every home page section can be shown or hidden and reordered from the panel. The switch sits on top of the section's own content tab (and in one list of all sections for the order); an empty section hides itself.
 - A value some customers do not want public (a campaign's goal and raised amount, prices, counts) has a panel switch; the page then shows what is left (the progress only, for example).
+- Showing, hiding and ordering sections is open to every customer on every plan; a plan limit never gates it.
 - Wording that depends on the customer's kind (association or foundation, school or academy) comes from a setting, not from code.
 
 ## Pages, not one long page
@@ -23,6 +24,17 @@ Standing rules from the project owner for every public website a project serves 
 - A card's picture opens the same page as its title (a duplicate link kept out of the tab order with `tabindex="-1"` and `aria-hidden="true"`).
 - Forms follow "Judge each screen as its user would" in Working Rules: fields as wide as their content, two or three to a row on a wide form, container queries for forms used in narrow and wide places.
 - Text alignment and the order of picture and text flip with the language's direction.
+
+## Maps
+
+- Maps use a free engine that needs no key or account: the OpenStreetMap embed (`openstreetmap.org/export/embed.html` with a marker), allowed in the security policy (`frame-src`). Never a Google Maps embed or a paid map service without the owner's approval.
+- The organization's location is one field in its site settings that takes coordinates or a link from any map service (Google, Apple, OpenStreetMap, including short links), stored as coordinates. The server follows a short link only on the map service's own hosts.
+- The map has a link that opens the place in the map service.
+
+## Match the reference design page by page
+
+- Each page takes the background of the same page in the reference design (measure the computed colors; a reference often uses different colors for the home page and the inner pages), plus its decorations (glows, shapes) and the footer picture.
+- Check every page in light and dark mode against the reference before calling it done.
 
 ## Templates and demos
 

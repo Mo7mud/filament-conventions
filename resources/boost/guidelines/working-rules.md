@@ -28,6 +28,7 @@ Standing rules from the project owner for every project of the team.
 - A decision, rule or instruction the owner gave in one project holds in every project: before building or asking, search the starter kit, then Cademia (the reference project), then these guidelines. Never ask again what one of them answers.
 - What fits every project (Filament screens, public website behavior, dashboards, privacy, tenancy, tables, guides) is built in the starter kit or written into these guidelines, then pulled into the product; never only in the product.
 - When the owner repeats an instruction, it is missing from these guidelines: add it here in the same change.
+- Plan limits and gates come only from the owner. A limit copied from another project is not a decision: trace where it came from and ask the owner before it gates anything a customer needs.
 - The owner runs the development server; use its address directly and never start another one.
 
 ## Judge each screen as its user would

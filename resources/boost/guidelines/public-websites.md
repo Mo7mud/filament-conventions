@@ -1,0 +1,30 @@
+# Public Websites
+
+Standing rules from the project owner for every public website a project serves (a tenant's landing page and its pages, or a platform's own site), whatever the template.
+
+## Content and visibility from the panel
+
+- Every text, picture, list, link and color of a template comes from the panel, with defaults from seeders; nothing on the page exists only in code or only in demo data. Whatever the page shows has its screen in the panel.
+- Every home page section can be shown or hidden and reordered from the panel. The switch sits on top of the section's own content tab (and in one list of all sections for the order); an empty section hides itself.
+- A value some customers do not want public (a campaign's goal and raised amount, prices, counts) has a panel switch; the page then shows what is left (the progress only, for example).
+- Wording that depends on the customer's kind (association or foundation, school or academy) comes from a setting, not from code.
+
+## Pages, not one long page
+
+- Each subject has its own page: about, contact, the list of each kind of record, each record's page, policies. Platform pages belong to the platform only; each tenant has its own pages, edited from its own panel.
+- The home page shows a limited number of each list (the newest or featured) with a "view all" link; the list page has search, filters and pagination.
+- The top menu holds the pages only, in the design reference's order; home page sections without a page of their own never go into the menu.
+- A page's address never collides with a panel's path (`/app`, `/admin`, `/platform`, `/donor`...): a template gives such a page another address, and every link uses the address the system gives, never a hand-built one.
+
+## Layout
+
+- The page's main action is the largest column and comes first in reading order: on a donate page the form takes two thirds on the start side (the right in Arabic), and the summary and the calculator take the last third.
+- A contact page always has a contact form: the form on two thirds on the start side, the other ways to reach the organization (phone, WhatsApp, email, address, hours) on the last third, and the map of its address across the page under them.
+- A card's picture opens the same page as its title (a duplicate link kept out of the tab order with `tabindex="-1"` and `aria-hidden="true"`).
+- Forms follow "Judge each screen as its user would" in Working Rules: fields as wide as their content, two or three to a row on a wide form, container queries for forms used in narrow and wide places.
+- Text alignment and the order of picture and text flip with the language's direction.
+
+## Templates and demos
+
+- A new design is added as another selectable template beside the existing ones, never in their place. When the owner gives a reference design, it is copied exactly (layout, sizes, colors, motion), then the owner chooses per part between it and the current one, or a merge of both.
+- The demo tenant shows every feature of every template with realistic content and pictures, and no real personal data, so the owner can judge each part in the browser.

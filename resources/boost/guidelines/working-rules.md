@@ -23,6 +23,25 @@ Standing rules from the project owner for every project of the team.
 - Before building or declaring done any role-facing area, check the project's competitor comparison documents when they exist, and build to that level, or tell the owner up front exactly what is left out and why.
 - Verify the result in a real browser (screenshots), not only with tests.
 
+## Decisions once, in the shared places
+
+- A decision, rule or instruction the owner gave in one project holds in every project: before building or asking, search the starter kit, then Cademia (the reference project), then these guidelines. Never ask again what one of them answers.
+- What fits every project (Filament screens, public website behavior, dashboards, privacy, tenancy, tables, guides) is built in the starter kit or written into these guidelines, then pulled into the product; never only in the product.
+- When the owner repeats an instruction, it is missing from these guidelines: add it here in the same change.
+- The owner runs the development server; use its address directly and never start another one.
+
+## Judge each screen as its user would
+
+Tests pass on screens that are still wrong. Before declaring a screen done, look at its screenshot (desktop and phone, Arabic and English) and check:
+
+- The main action of the page is the largest and first thing in reading order (the right side in Arabic); helpers (calculators, summaries, side info) take the smaller column.
+- Every field is as wide as what it holds: an amount, a phone number, a date or a count never stretches across a wide form. A wide form puts its fields two or three to a row; a long text (a message, an address) takes the whole row.
+- A form used in a narrow column and on a wide page adapts to its own width (CSS container queries, `@container`), not to the screen width.
+- No holes: rows of cards, stats and fields are full, and a lone item is merged or completed.
+- Every picture, title and button of a card that has a page opens that page.
+- Every link leads where its label says, without a login the visitor did not ask for.
+- Text alignment and the order of picture and text follow the language's direction.
+
 ## Standard Arabic inside the project
 
 - Every Arabic text inside the project is Modern Standard Arabic (فصحى), never colloquial: translation files, interface text, demo data, default texts in migrations, notification templates, tests and documentation files.

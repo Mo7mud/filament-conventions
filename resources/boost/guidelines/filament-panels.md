@@ -103,6 +103,19 @@ use Nagi\FilamentDaisyUiThemes\FilamentDaisyUiThemesPlugin;
 - Each card gets a color by its content (people, sessions, success, payments, problems...), and no color repeats on the same screen.
 - The color goes in three places only: the card border, a side shadow, and the text and icon color inside it. The background never changes; it follows the theme (light, dark or DaisyUI).
 - Build every card through one shared stat card helper. It adds the classes with `Stat::extraAttributes([...], merge: true)` on the card root (`fi-wi-stats-overview-stat`); style `-label`, `-value`, `-description` and the `.fi-icon` inside `-label-ctn`, and mirror the shadow for right-to-left (`[dir="rtl"]`).
+- A row holds four cards, as on Cademia's dashboards: every stats widget sets `protected int|array|null $columns = ['@xl' => 4, '!@lg' => 4];` through one shared constant (in the starter kit `StatCard::COLUMNS`, enforced by an architecture test). Plan the cards in fours: a row of three or five leaves a hole; merge a lone figure into another card's description (an average under its count) or add the card the screen is missing.
+- Each card opens what it counts: `->url()` to the resource's list with the matching filters (`Resource::getUrl('index', ['filters' => ['status' => ['value' => ...]]])`), and only for those allowed that screen.
+
+## Dashboards: rich, like Cademia's
+
+The dashboard is the first screen each role sees; build it to Cademia's level, never as a row of totals only. Every widget is gated by the permission of what it shows.
+
+- A setup checklist on top until the required setup steps are done (the starter kit's `SetupSteps` contract and `SetupChecklist` widget), then it hides itself.
+- A row of today's or this month's figures, with the change from the previous period in the description.
+- A row of what needs action now: records waiting for review, things ending soon, unread messages, problems; each card opens the filtered list.
+- A trend chart (per month, with a period switch) next to the latest records table; each row opens its record.
+- A table of what is running (active campaigns, subscriptions, orders...) with its progress and what is left, the most urgent first.
+- Every portal (customers, donors, guardians) gets its own dashboard of the same kind: their figures this year and in total, what is due next, their latest records with their receipts, and a link to the full list.
 
 ## Tests
 

@@ -33,6 +33,7 @@ Standing rules from the project owner for every public website a project serves 
 
 ## Match the reference design page by page
 
+- Each page is ported from the reference's own code for that page, with its sizes, grid, shades and motion read from the source files: a page often uses another component than its home section (a gallery page with a bento grid where the home page has a sliding row), so never reuse the home section for a page without comparing them.
 - Each page takes the background of the same page in the reference design (measure the computed colors; a reference often uses different colors for the home page and the inner pages), plus its decorations (glows, shapes) and the footer picture.
 - Check every page in light and dark mode against the reference before calling it done.
 

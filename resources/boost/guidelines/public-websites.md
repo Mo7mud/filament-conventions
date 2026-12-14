@@ -7,7 +7,8 @@ Standing rules from the project owner for every public website a project serves 
 - Every text, picture, list, link and color of a template comes from the panel, with defaults from seeders; nothing on the page exists only in code or only in demo data. Whatever the page shows has its screen in the panel.
 - Every home page section can be shown or hidden and reordered from the panel. The switch sits on top of the section's own content tab (and in one list of all sections for the order); an empty section hides itself.
 - A value some customers do not want public (a campaign's goal and raised amount, prices, counts) has a panel switch; the page then shows what is left (the progress only, for example).
-- Showing, hiding and ordering sections is open to every customer on every plan; a plan limit never gates it.
+- Every website setting (template, sections, hero picture, search engine details, analytics and codes) is open on every plan; only premium and paid templates have their own limits.
+- A platform's landing page is always shown; it has no switch to hide it.
 - Wording that depends on the customer's kind (association or foundation, school or academy) comes from a setting, not from code.
 
 ## Pages, not one long page

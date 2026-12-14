@@ -32,6 +32,13 @@ Standing rules from the project owner for every public website a project serves 
 - The organization's location is one field in its site settings that takes coordinates or a link from any map service (Google, Apple, OpenStreetMap, including short links), stored as coordinates. The server follows a short link only on the map service's own hosts.
 - The map has a link that opens the place in the map service.
 
+## Photo galleries
+
+- A gallery is albums, never one long list of photos: each album has a title, date, category and cover, and the gallery page filters them by category and year, with search and pagination. A record with photos (a campaign, an event) has its own album, so a photo is uploaded once.
+- Every uploaded photo is converted to WebP (a large size and a thumbnail) with its metadata (EXIF, location) removed, and the original is not kept.
+- Photo storage has a limit per plan, set from the platform panel; the trash counts toward it.
+- A photo showing beneficiaries stays off the website until their consent (or their guardian's) is recorded.
+
 ## Match the reference design page by page
 
 - Each page is ported from the reference's own code for that page, with its sizes, grid, shades and motion read from the source files: a page often uses another component than its home section (a gallery page with a bento grid where the home page has a sliding row), so never reuse the home section for a page without comparing them.

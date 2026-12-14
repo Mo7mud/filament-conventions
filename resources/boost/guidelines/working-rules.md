@@ -12,6 +12,12 @@ Standing rules from the project owner for every project of the team.
 
 - Menus and lists opened from the top bar of any interface (notifications, account, themes, quick actions) open as a floating window under their button, like the account menu, never as a side panel that slides over the page. In Filament panels this is built with the shared tools (see Filament Panels, "Topbar menus").
 
+## One person, accounts in several tenants
+
+- In a project with tenants, a user is unique within its tenant only: the same email, phone and password may open accounts in several tenants.
+- Where the address does not tell the tenant (the platform's main domain, a phone app), sign-in takes the email or phone and the password only: one matching account goes straight in, several are listed by their tenants' names for the person to choose, and no other tenant is ever shown. Never a public search or list of tenants.
+- Each tenant has a public link on the platform's main domain (`/open/{tenant ULID}`) with a QR code in its panel, that opens the phone app on the tenant (Android App Links and iOS Universal Links, set from the platform panel) or a page with the app's stores and the sign-in. A tenant's own domain is never an app link, since an app's domains are fixed when it is built.
+
 ## Dependencies and licenses
 
 - Libraries only under MIT, BSD, Apache 2.0 or ISC; never GPL or AGPL. Fonts under OFL, icons under open licenses, and no images without a license.

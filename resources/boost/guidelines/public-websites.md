@@ -6,6 +6,7 @@ Standing rules from the project owner for every public website a project serves 
 
 - Every text, picture, list, link and color of a template comes from the panel, with defaults from seeders; nothing on the page exists only in code or only in demo data. Whatever the page shows has its screen in the panel.
 - Every home page section can be shown or hidden and reordered from the panel. The switch sits on top of the section's own content tab (and in one list of all sections for the order); an empty section hides itself.
+- Every visual detail of a template is set from the panel, not only its colors: the corner radius of cards, whether cards have borders and their color, the card background and the page background, each for light and dark mode. Empty means the template's own default, so the reference look stays until the customer changes it. These are website settings shared by every template, never one template's own content: the starter kit gives them to each template as CSS variables (`--site-card-radius`, `--site-card-bg`, `--site-border`, `--site-page-bg`, set per mode), and every template reads them with its own values as the fallback (`var(--site-card-bg, #fff)`).
 - A value some customers do not want public (a campaign's goal and raised amount, prices, counts) has a panel switch; the page then shows what is left (the progress only, for example).
 - Every website setting (template, sections, hero picture, search engine details, analytics and codes) is open on every plan; only premium and paid templates have their own limits.
 - A platform's landing page is always shown; it has no switch to hide it.
@@ -17,6 +18,11 @@ Standing rules from the project owner for every public website a project serves 
 - The home page shows a limited number of each list (the newest or featured) with a "view all" link; the list page has search, filters and pagination.
 - The top menu holds the pages only, in the design reference's order; home page sections without a page of their own never go into the menu.
 - A page's address never collides with a panel's path (`/app`, `/admin`, `/platform`, `/donor`...): a template gives such a page another address, and every link uses the address the system gives, never a hand-built one.
+
+## Sharing
+
+- Every public page that can be shared has share buttons: each record's page (a campaign, an event, an album, a sponsored person, an article) and the pages people pass on (a sponsorship or donation page). The buttons are WhatsApp, Facebook, X, Telegram, copy the link, and the phone's own share sheet (`navigator.share`) where the browser has one. They stand out where the visitor looks first: on the page's main picture, or in a bar at the top of the page when it has none; never a small card further down.
+- The shared link carries the network it was shared on (`utm_source`), so the reports tell which network brought the visitor. Build the links with one shared helper (in the starter kit `Modules\Site\Data\ShareLinks::for()`), never by hand in each page.
 
 ## Layout
 

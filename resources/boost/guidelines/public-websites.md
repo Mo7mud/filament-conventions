@@ -38,6 +38,10 @@ Standing rules from the project owner for every public website a project serves 
 - Every uploaded photo is converted to WebP (a large size and a thumbnail) with its metadata (EXIF, location) removed, and the original is not kept.
 - Photo storage has a limit per plan, set from the platform panel; the trash counts toward it.
 - A photo showing beneficiaries stays off the website until their consent (or their guardian's) is recorded.
+- An album has a description that tells the visitor what happened, where, how and for whom, and a place with its date. Its page puts the album (the details, the description in paragraphs, then the photos) on two thirds at the start side, and on the last third the record it belongs to (a campaign with its donate button, an event), the gallery's search, filters and order, and the other albums with their covers.
+- A photo on the home page opens its album, not the photo alone; the album's own page opens a photo in the full-screen viewer.
+- Each kind of card (campaign, event, sponsored person...) has its own look, so a visitor tells them apart at a glance, and a card with a page opens it.
+- A beneficiary's documents (medical reports, social research, papers) each carry a visibility the organization chooses: internal only (the default), the sponsors in their portal, or every visitor once the consent of the person or their guardian is recorded.
 
 ## Match the reference design page by page
 

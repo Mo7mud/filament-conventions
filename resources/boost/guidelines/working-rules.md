@@ -18,6 +18,10 @@ Standing rules from the project owner for every project of the team.
 - Where the address does not tell the tenant (the platform's main domain, a phone app), sign-in takes the email or phone and the password only: one matching account goes straight in, several are listed by their tenants' names for the person to choose, and no other tenant is ever shown. Never a public search or list of tenants.
 - Each tenant has a public link on the platform's main domain (`/open/{tenant ULID}`) with a QR code in its panel, that opens the phone app on the tenant (Android App Links and iOS Universal Links, set from the platform panel) or a page with the app's stores and the sign-in. A tenant's own domain is never an app link, since an app's domains are fixed when it is built.
 
+## Two-factor authentication is never required
+
+- Two-factor authentication is each user's own choice, turned on from their profile, in every panel and every app. Nothing requires it: no setting, role, panel or middleware forces a user to turn it on.
+
 ## Dependencies and licenses
 
 - Libraries only under MIT, BSD, Apache 2.0 or ISC; never GPL or AGPL. Fonts under OFL, icons under open licenses, and no images without a license.

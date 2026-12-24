@@ -41,6 +41,11 @@ Standing rules from the project owner for every project of the team.
 - Plan limits and gates come only from the owner. A limit copied from another project is not a decision: trace where it came from and ask the owner before it gates anything a customer needs.
 - The owner runs the development server; use its address directly and never start another one.
 
+## Code map and package sources
+
+- The graphify code map rebuilds itself after every commit through its git hook. Never rebuild it by hand, and never tell anyone to run `graphify update .` after an edit.
+- Reading `vendor` is forbidden. When unsure about a package's API, use Laravel Boost's `search-docs`.
+
 ## Judge each screen as its user would
 
 Tests pass on screens that are still wrong. Before declaring a screen done, look at its screenshot (desktop and phone, Arabic and English) and check:

@@ -31,6 +31,7 @@ Standing rules from the project owner for every public website a project serves 
 - A card's picture opens the same page as its title (a duplicate link kept out of the tab order with `tabindex="-1"` and `aria-hidden="true"`).
 - Forms follow "Judge each screen as its user would" in Working Rules: fields as wide as their content, two or three to a row on a wide form, container queries for forms used in narrow and wide places.
 - Text alignment and the order of picture and text flip with the language's direction.
+- Every page of every website has the back-to-top button of Filament Panels (`@include('core::back-to-top')` before `</body>` in each layout, a product's own layout included).
 
 ## Maps
 

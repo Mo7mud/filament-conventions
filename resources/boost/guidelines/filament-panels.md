@@ -115,7 +115,12 @@ The dashboard is the first screen each role sees; build it to Cademia's level, n
 - A row of what needs action now: records waiting for review, things ending soon, unread messages, problems; each card opens the filtered list.
 - A trend chart (per month, with a period switch) next to the latest records table; each row opens its record.
 - A table of what is running (active campaigns, subscriptions, orders...) with its progress and what is left, the most urgent first.
+- The rows of cards come first, then the charts and the lists under them, whatever their sort (the starter kit's `Dashboard` page orders them).
 - Every portal (customers, donors, guardians) gets its own dashboard of the same kind: their figures this year and in total, what is due next, their latest records with their receipts, and a link to the full list.
+
+## Back to top
+
+Every panel page has a button back to the top: it shows once the page is scrolled a screen down, sits at the bottom on the start side (away from a WhatsApp button), has a label for screen readers, and scrolls without motion when the reader asks for reduced motion. In the starter kit it is `core::back-to-top`, added to every panel by `PanelDefaults`.
 
 ## Tests
 

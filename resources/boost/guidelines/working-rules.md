@@ -50,6 +50,11 @@ Standing rules from the project owner for every project of the team.
 
 - The minimum password length is 8 characters for every account, platform operators included.
 
+## Tests on MySQL
+
+- The servers run MySQL, and it shows errors SQLite hides (strict types, key lengths, grouping, date functions), so the local tests always run on MySQL: `phpunit.xml` sets `DB_CONNECTION=mysql` and a separate `<project>_test` database, and the user and password come from `.env`. The GitHub workflow stays as every project has it.
+- Never point the tests at the development database: `RefreshDatabase` wipes it. The local database user may create `<project>_test_*` for parallel runs.
+
 ## Code map and package sources
 
 - The graphify code map rebuilds itself after every commit through its git hook. Never rebuild it by hand, and never tell anyone to run `graphify update .` after an edit.

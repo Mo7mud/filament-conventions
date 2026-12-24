@@ -6,6 +6,7 @@ Standing rules from the project owner for every project of the team.
 
 - No operational values in code: prices, countries, currencies, texts, colors, time limits, rules and links are settings in the panel, and their defaults come from seeders.
 - Never hardcode a single business behavior. When customers might do something differently, build every option and let them choose in the panel, either at the moment of the action or as a setting (per company or per tenant where the project has tenants).
+- Anything that holds a number or could take more than one value is a panel setting, with no exception and for no reason: thresholds, counts, limits, durations, and the contents of presets and ready-made templates (set by the platform for every tenant, then editable by the tenant after it picks one). Only its default lives in code, in the setting's definition or a seeder.
 - When planning a feature, do not ask the owner to pick one behavior; build the options and the setting or action choice that switches between them. Ask only when the options themselves are unclear.
 
 ## Floating menus, not side panels

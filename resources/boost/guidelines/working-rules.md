@@ -52,7 +52,7 @@ Standing rules from the project owner for every project of the team.
 
 ## Tests on MySQL
 
-- The servers run MySQL, and it shows errors SQLite hides (strict types, key lengths, grouping, date functions), so the local tests always run on MySQL: `phpunit.xml` sets `DB_CONNECTION=mysql` and a separate `<project>_test` database, and the user and password come from `.env`. The GitHub workflow stays as every project has it.
+- The servers run MySQL or MariaDB (the two are compatible), and they show errors SQLite hides (strict types, key lengths, grouping, date functions), so every test run is on MySQL and none on SQLite, not even a quick one (owner's order 2026-12-25): `phpunit.xml` sets `DB_CONNECTION=mysql` and a separate `<project>_test` database, and the user and password come from `.env`. The GitHub workflow stays as every project has it.
 - Never point the tests at the development database: `RefreshDatabase` wipes it. The local database user may create `<project>_test_*` for parallel runs.
 
 ## Code map and package sources

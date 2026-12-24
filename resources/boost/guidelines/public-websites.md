@@ -26,6 +26,16 @@ Standing rules from the project owner for every public website a project serves 
 
 ## Layout
 
+- A website's content fills the window at every width, responsively: the side space and the letters grow with the window. Never a fixed column in the middle of a wide screen; only a long text to read (an article, a policy) keeps a comfortable line.
+- Text never touches or crosses a drawn line (a timeline, a border): the line has its own column or space beside it.
+- The first part of a page (its hero) fits the window with the top bars on a common desktop screen; its picture is cut by the window's height, never stretching the part.
+- Moving parts (sliders, moving words) do not stop when the pointer passes over them; a pause button and the visitor's reduced-motion setting stop them.
+- A long screenshot scrolls inside its own window with a visible scroll bar and moves down slowly by itself once it appears on the screen, under a mouse-wheel mark alone, with no words. The pointer (or a finger, or keyboard focus) stops it, and the visitor scrolls it by hand; it goes on when they leave. A magnifier button on every picture, or a press on the picture itself, opens that picture alone in a window of about two thirds of the screen with zoom buttons. It is never a gallery: no arrows, no counter and no small pictures of the others.
+- Dark surfaces and the dark mode lean to blue or green, never to brown or red.
+- Tajawal is the default font of every template, the platform's and the tenants', for headings and texts alike, served from the project's own files. A template takes another font only when the owner asks.
+- Phone app screens shown on a website are interactive: real screenshots inside a phone frame, with tap areas that open the next screen and a back button; the pictures and the tap areas come from the panel, and the screens after the first load on the first tap.
+- Screenshots of the system on a website are taken again whenever the screens they show change.
+- Screens of a phone app are the app's real ones, all shown side by side and whole, never cut, each under the name of the role that uses it; the pictures, roles and texts come from the panel.
 - The page's main action is the largest column and comes first in reading order: on a donate page the form takes two thirds on the start side (the right in Arabic), and the summary and the calculator take the last third.
 - A contact page always has a contact form: the form on two thirds on the start side, the other ways to reach the organization (phone, WhatsApp, email, address, hours) on the last third, and the map of its address across the page under them.
 - A card's picture opens the same page as its title (a duplicate link kept out of the tab order with `tabindex="-1"` and `aria-hidden="true"`).

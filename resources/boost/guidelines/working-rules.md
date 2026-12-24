@@ -41,6 +41,14 @@ Standing rules from the project owner for every project of the team.
 - Plan limits and gates come only from the owner. A limit copied from another project is not a decision: trace where it came from and ask the owner before it gates anything a customer needs.
 - The owner runs the development server; use its address directly and never start another one.
 
+## Names the owner uses
+
+- `Mo7mud/filament-starter` is "الحزمة البادئة" (the starter package), never "القالب". "القالب" means an appearance template only (a site template, a theme).
+
+## Passwords
+
+- The minimum password length is 8 characters for every account, platform operators included.
+
 ## Code map and package sources
 
 - The graphify code map rebuilds itself after every commit through its git hook. Never rebuild it by hand, and never tell anyone to run `graphify update .` after an edit.

@@ -35,6 +35,7 @@ Standing rules from the project owner for every public website a project serves 
 - Tajawal is the default font of every template, the platform's and the tenants', for headings and texts alike, served from the project's own files. A template takes another font only when the owner asks.
 - Phone app screens shown on a website are interactive: real screenshots inside a phone frame, with tap areas that open the next screen and a back button; the pictures and the tap areas come from the panel, and the screens after the first load on the first tap.
 - Screenshots of the system on a website are taken again whenever the screens they show change.
+- A screenshot of the system shows the whole page, its full length, not only the part a window shows: when the panel scrolls inside its layout, the screenshot grows by what that inner area hides.
 - Screens of a phone app are the app's real ones, all shown side by side and whole, never cut, each under the name of the role that uses it; the pictures, roles and texts come from the panel.
 - The page's main action is the largest column and comes first in reading order: on a donate page the form takes two thirds on the start side (the right in Arabic), and the summary and the calculator take the last third.
 - A contact page always has a contact form: the form on two thirds on the start side, the other ways to reach the organization (phone, WhatsApp, email, address, hours) on the last third, and the map of its address across the page under them.
@@ -70,3 +71,4 @@ Standing rules from the project owner for every public website a project serves 
 
 - A new design is added as another selectable template beside the existing ones, never in their place. When the owner gives a reference design, it is copied exactly (layout, sizes, colors, motion), then the owner chooses per part between it and the current one, or a merge of both.
 - The demo tenant shows every feature of every template with realistic content and pictures, and no real personal data, so the owner can judge each part in the browser.
+- The demo data fills every screen of every panel: no empty list, card or chart. It covers a long period (a year, the work growing month by month, up to today) so each period of the dashboard and its charts has a shape, and its figures look like a healthy business: its net is positive. A year lived day by day goes through the same actions the screens use, at each day's own time.

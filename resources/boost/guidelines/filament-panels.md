@@ -121,6 +121,16 @@ The dashboard is the first screen each role sees; build it to Cademia's level, n
 - The rows of cards come first, then the charts and the lists under them, whatever their sort (the starter kit's `Dashboard` page orders them).
 - Every portal (customers, donors, guardians) gets its own dashboard of the same kind: their figures this year and in total, what is due next, their latest records with their receipts, and a link to the full list.
 
+## Side menu order
+
+- The side menu is ordered by importance and frequency of use, never by module or alphabet: the daily work first, then what is used now and then, then set-up, with the settings last. The product lists its groups once, in that order, with `Panel::navigationGroups()`; inside a group `$navigationSort` puts the records people open every day before reports, and categories, types and stages at the end.
+- A group has one name in every language, taken from one translation key, or it splits in two.
+
+## User guide
+
+- Every guide page has a picture of its screen, taken from sample data in the light theme, with no real organization's name or logo, in every language of the interface; take it again when the screen changes. A page without a picture shows no empty frame.
+- The guide names buttons and screens exactly as the interface does, and follows the order of the side menu. The platform's website links to it from its top menu.
+
 ## Back to top
 
 Every panel page has a button back to the top: it shows once the page is scrolled a screen down, sits at the bottom on the start side (away from a WhatsApp button), has a label for screen readers, and scrolls without motion when the reader asks for reduced motion. In the starter kit it is `core::back-to-top`, added to every panel by `PanelDefaults`.

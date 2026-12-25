@@ -124,12 +124,19 @@ The dashboard is the first screen each role sees; build it to Cademia's level, n
 ## Side menu order
 
 - The side menu is ordered by importance and frequency of use, never by module or alphabet: the daily work first, then what is used now and then, then set-up, with the settings last. The product lists its groups once, in that order, with `Panel::navigationGroups()`; inside a group `$navigationSort` puts the records people open every day before reports, and categories, types and stages at the end.
+- Everything that reaches people (send a notice, message users, announcements, newsletter subscribers, message templates, sent messages) stands in one group, "Communication". What a person opens once in a while (my sessions, the user guide) stands in the last group of the menu.
+- Reaching people is two screens: one sends a notice to the bell and the phone, one writes to users by email and the other channels. Both choose from the same audiences, show how many people will get it before sending, and keep a log.
 - A group has one name in every language, taken from one translation key, or it splits in two.
 
 ## User guide
 
 - Every guide page has a picture of its screen, taken from sample data in the light theme, with no real organization's name or logo, in every language of the interface; take it again when the screen changes. A page without a picture shows no empty frame.
 - The guide names buttons and screens exactly as the interface does, and follows the order of the side menu. The platform's website links to it from its top menu.
+- A guide page puts the steps first and the explanation after them. It opens with where the screen stands in the menu and the permission that opens it, both read from the panel itself and never written by hand.
+- Each important step has its own picture, cut to the part it is about with a ring around what to press, and a short caption under it; one picture for the whole page is not enough. The same steps have pictures in every language, and a test finds a missing one.
+- A screen's name in the text is a link to its guide page, and the contents follow the menu's own groups and order.
+- The text tells the reader what each thing is good for, what it affects, and what follows from each choice of a setting, with an example; never only which button to press.
+- Rows of a term and its meaning both start on the start side of the page.
 
 ## Back to top
 

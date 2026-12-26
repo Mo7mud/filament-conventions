@@ -16,7 +16,7 @@ Standing rules from the project owner for every public website a project serves 
 
 - Each subject has its own page: about, contact, the list of each kind of record, each record's page, policies. Platform pages belong to the platform only; each tenant has its own pages, edited from its own panel.
 - The home page shows a limited number of each list (the newest or featured) with a "view all" link; the list page has search, filters and pagination.
-- The top menu holds the pages only, in the design reference's order; home page sections without a page of their own never go into the menu.
+- The top menu holds the pages only, in the design reference's order; home page sections without a page of their own never go into the menu. An entry opens the subject's page (`/gallery`, `/news`), never its section on the home page.
 - A page's address never collides with a panel's path (`/app`, `/admin`, `/platform`, `/donor`...): a template gives such a page another address, and every link uses the address the system gives, never a hand-built one.
 
 ## Sharing
@@ -52,12 +52,13 @@ Standing rules from the project owner for every public website a project serves 
 
 ## Photo galleries
 
-- A gallery is albums, never one long list of photos: each album has a title, date, category and cover, and the gallery page filters them by category and year, with search and pagination. A record with photos (a campaign, an event) has its own album, so a photo is uploaded once.
+- A gallery is albums, never one long list of photos: each album has a title, date, category and cover, and the gallery page filters them by category and year, with search and pagination. A record with photos (a campaign, an event) has its own album, so a photo is uploaded once. A sponsored person's album shows on their own page only, never among the gallery's albums.
 - Every uploaded photo is converted to WebP (a large size and a thumbnail) with its metadata (EXIF, location) removed, and the original is not kept.
 - Photo storage has a limit per plan, set from the platform panel; the trash counts toward it.
 - A photo showing beneficiaries stays off the website until their consent (or their guardian's) is recorded.
-- An album has a description that tells the visitor what happened, where, how and for whom, and a place with its date. Its page puts the album (the details, the description in paragraphs, then the photos) on two thirds at the start side, and on the last third the record it belongs to (a campaign with its donate button, an event), the gallery's search, filters and order, and the other albums with their covers.
-- A photo on the home page opens its album, not the photo alone; the album's own page opens a photo in the full-screen viewer.
+- An album has a description that tells the visitor what happened, where, how and for whom, and a place with its date. Its page puts the album (the photos first, then the details and the description in paragraphs under them) on two thirds at the start side, and on the last third the record it belongs to (a campaign with its donate button, an event), the gallery's search, filters and order, and the other albums with their covers.
+- On every record's page (an album, a campaign, an event, an article, a sponsored person) the pictures stand above the text, never under it.
+- The home page shows the latest photos in a row that moves by itself, each with its name on hover (always on a touch screen). A photo there opens its album, not the photo alone; the album's own page opens a photo in the full-screen viewer.
 - Each kind of card (campaign, event, sponsored person...) has its own look, so a visitor tells them apart at a glance, and a card with a page opens it.
 - A beneficiary's documents (medical reports, social research, papers) each carry a visibility the organization chooses: internal only (the default), the sponsors in their portal, or every visitor once the consent of the person or their guardian is recorded.
 
@@ -69,6 +70,7 @@ Standing rules from the project owner for every public website a project serves 
 
 ## Templates and demos
 
+- Every behavior the owner asks for holds in every template: build it in the shared views or services, never in one template only. A template that draws a page itself follows the same behavior.
 - A new design is added as another selectable template beside the existing ones, never in their place. When the owner gives a reference design, it is copied exactly (layout, sizes, colors, motion), then the owner chooses per part between it and the current one, or a merge of both.
 - The demo tenant shows every feature of every template with realistic content and pictures, and no real personal data, so the owner can judge each part in the browser.
 - Pictures of people, generated or stock, show men, boys, and girls under 12 only: never a woman, not even in the background. A text about a woman gets a picture without people. Each picture shows what its own record says, and none carries a brand, a readable text or a recognisable face.

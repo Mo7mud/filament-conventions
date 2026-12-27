@@ -21,7 +21,7 @@ Standing rules from the project owner for every public website a project serves 
 
 ## Sharing
 
-- Every public page that can be shared has share buttons: each record's page (a campaign, an event, an album, a sponsored person, an article) and the pages people pass on (a sponsorship or donation page). The buttons are WhatsApp, Facebook, X, Telegram, copy the link, and the phone's own share sheet (`navigator.share`) where the browser has one. They stand out where the visitor looks first: on the page's main picture, or in a bar at the top of the page when it has none; never a small card further down.
+- Every public page that can be shared has share buttons: each record's page (a campaign, an event, an album, a sponsored person, an article) and the pages people pass on (a sponsorship or donation page). The buttons are WhatsApp, Facebook, X, Telegram, copy the link, and the phone's own share sheet (`navigator.share`) where the browser has one. Each network shows as its icon in its own color, never its name as text; the name is in the button's `aria-label` and `title`. They stand out where the visitor looks first: on the page's main picture, or in a bar at the top of the page when it has none; never a small card further down.
 - The shared link carries the network it was shared on (`utm_source`), so the reports tell which network brought the visitor. Build the links with one shared helper (in the starter kit `Modules\Site\Data\ShareLinks::for()`), never by hand in each page.
 
 ## Layout

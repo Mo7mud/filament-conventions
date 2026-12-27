@@ -52,6 +52,21 @@ Every tab set is a client-side tab set: Alpine.js switches tabs at once in the b
 - Tables update through Livewire (filters, actions, refreshes), never through a full page reload or a link to the same page.
 - List page tabs (`getTabs()` on a List page) filter the table through Livewire and are allowed as they are.
 
+- Settings pages use tabs down the side (`Tabs::vertical()`) once they pass three, and similar groups share one tab as titled sections, so the list of tabs stays short (in the starter kit: `settings_tabs` in `module.php`). On a phone the tabs lie in one sliding row above the fields.
+- A platform page that sets the starting values of the tenants' modules says so under its title.
+
+## Side menu
+
+- Every screen but the dashboard stands in a named group, and the groups come in the order of daily use: what is worked on every day first, then money and reports, then settings and system, and help last. The panel sets that order in one place (`navigationGroups()`), and a test fails on a screen left out of it.
+- The platform panel's top bar has a button that opens the platform's own website in a new tab.
+
+## Plans of a platform
+
+- A plan is chosen by module: each module has its own card with its functions under it, taken whole or in part. What a plan leaves out loses its screens, permissions, public pages and API, and keeps its data.
+- No selling points typed by hand: the plan's card on the website is written from its modules and limits.
+- The platform's own tools are never offered in a plan.
+- Every plan has a limit on the total storage space, beside the limits of single modules. It never refuses what visitors send (a payment proof, a request's papers).
+
 ## Topbar menus: floating dropdowns
 
 - Everything opened from the topbar opens as a floating dropdown under its button, like the user menu: the notification bell, the theme switcher and any custom topbar menu. Never a slide-over (`slideOver()`) or a side drawer that covers the side of the page.

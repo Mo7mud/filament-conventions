@@ -53,7 +53,7 @@ Every tab set is a client-side tab set: Alpine.js switches tabs at once in the b
 - List page tabs (`getTabs()` on a List page) filter the table through Livewire and are allowed as they are.
 
 - Settings pages use tabs down the side (`Tabs::vertical()`) once they pass three, and similar groups share one tab as titled sections, so the list of tabs stays short (in the starter kit: `settings_tabs` in `module.php`). On a phone the tabs lie in one sliding row above the fields.
-- A platform page that sets the starting values of the tenants' modules says so under its title.
+- The platform's settings page holds the platform's own settings, and, in one tab, the values the state sets (tax brackets, insurance limits, legal terms), changed there once for every tenant without a value of its own. What concerns one tenant alone (its registration number, receipt prefix, reminders) is edited from that tenant's panel only (in the starter kit: `'law' => true` or `'platform' => true` on the setting).
 
 ## Side menu
 

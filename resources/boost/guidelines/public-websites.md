@@ -35,7 +35,7 @@ Standing rules from the project owner for every public website a project serves 
 - Dark surfaces and the dark mode lean to blue or green, never to brown or red.
 - Tajawal is the default font of every template, the platform's and the tenants', for headings and texts alike, served from the project's own files. A template takes another font only when the owner asks.
 - Phone app screens shown on a website are interactive: real screenshots inside a phone frame, with tap areas that open the next screen and a back button; the pictures and the tap areas come from the panel, and the screens after the first load on the first tap.
-- Screenshots of the system on a website are taken again whenever the screens they show change.
+- Screenshots of the system on a website are taken again whenever the screens they show change. Each shows the whole page from top to bottom, in the hero and everywhere else: the content to its last row with inner scrolls opened, and the whole side menu, its groups folded as needed to fit beside the content.
 - A screenshot of the system shows the whole page, its full length, not only the part a window shows: when the panel scrolls inside its layout, the screenshot grows by what that inner area hides.
 - Screens of a phone app are the app's real ones, all shown side by side and whole, never cut, each under the name of the role that uses it; the pictures, roles and texts come from the panel.
 - The page's main action is the largest column and comes first in reading order: on a donate page the form takes two thirds on the start side (the right in Arabic), and the summary and the calculator take the last third.

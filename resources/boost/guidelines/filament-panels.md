@@ -76,6 +76,8 @@ Every tab set is a client-side tab set: Alpine.js switches tabs at once in the b
 ## Forms and modals
 
 - Cards side by side have about the same height: a short card next to a short one, a long one next to a long one, and a card with no match takes the full width.
+- A grid of cards with lists of different lengths (modules with their functions) is ordered by length, so the cards of each row hold about as many items, and the last row has no hole.
+- What an operator can open for one customer is offered on that customer's own page, never only after a record is made for it on another screen.
 - A modal with two cards in a row is widened (`modalWidth`), and its row becomes one column on small screens.
 - One choice from several options is a `Radio` group, or a `Select` for long lists. Never `ToggleButtons`, buttons styled as options, or several checkboxes for one value. In custom (non-Filament) views, `<input type="radio">` inside a `label`.
 - Long lists (time zones, countries, currencies) are searchable, with translated names searchable in Arabic and English.
